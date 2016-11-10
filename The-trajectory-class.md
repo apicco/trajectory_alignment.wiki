@@ -1,0 +1,1 @@
+lets discover the trajectory class
