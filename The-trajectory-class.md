@@ -1,83 +1,83 @@
-** The trajectory class **
+#The trajectory class
 
-_Trajectory definition_
-'traj(**annotations)' creates a new empty trajectory. Annotations are an optional dictionary allowing whatever entries are needed about the trajectory (name, date, experiment,..)
+**Trajectory definition**
+`traj(**annotations)` creates a new empty trajectory. Annotations are an optional dictionary allowing whatever entries are needed about the trajectory (name, date, experiment,..)
 
-'t = Traj( what = "my first trajectory" , folder = "home/foo/" , experiment = "very important" , mood = "today is a beautiful day" )'
+`t = Traj( what = "my first trajectory" , folder = "home/foo/" , experiment = "very important" , mood = "today is a beautiful day" )`
 
 Annotations can be read:
 
-'print( d.annotations()[ 'what' ])'
+`print( d.annotations()[ 'what' ])`
 
 or modified:
 
 d.annotations()[ 'mood' ]= 'all this seems pretty complicated. But it is not!'
 
-'print(t)' prints the trajectory content and its annotatinos.
+`print(t)` prints the trajectory content and its annotatinos.
 
-_Trajectory attributes_
+**Trajectory attributes**
 
 A trajectory contains several attributes:
-* '.frames()' is an array of frame indexes of the original image. If the time is present, then '.frames()' and '.t()' must have the same length.
-* '.t()' is an arry of time values associated to each frame, if any. Te array of '.t()' must have the same length as '.frames()'.
-* '.coord()' is a matrix of the spatial coordinate of the fluorescent spot centroid.
-* '.f()' an array of fluorescence intensities measured from the spots.
-* '.mol()' an array of number of molecules, if known.
-* 'n()' if traj() is an average trajectory, then '.n()' outputs an array containing the number of trajectories used to compute the average at each datapoind.
+* `.frames()` is an array of frame indexes of the original image. If the time is present, then `.frames()` and `.t()` must have the same length.
+* `.t()` is an arry of time values associated to each frame, if any. Te array of `.t()` must have the same length as `.frames()`.
+* `.coord()` is a matrix of the spatial coordinate of the fluorescent spot centroid.
+* `.f()` an array of fluorescence intensities measured from the spots.
+* `.mol()` an array of number of molecules, if known.
+* `n()` if traj() is an average trajectory, then `.n()` outputs an array containing the number of trajectories used to compute the average at each datapoind.
 
-'.t()', '.coord()', '.f()' and '.n()' have related attributes containing the measured errors, if known. The errors are called with '.t_err()', '.coord_err()', '.f_err()' and '.mol_err()' respectively.
+`.t()`, `.coord()`, `.f()` and `.n()` have related attributes containing the measured errors, if known. The errors are called with `.t_err()`, `.coord_err()`, `.f_err()` and `.mol_err()` respectively.
 
-Attribute values can be set with 'input_values( attribute , array , unit = '' )':
+Attribute values can be set with `input_values( attribute , array , unit = '' )`:
 
-'d.input_values( 't'  ,  [ 0.1 , 0.2 , 0.3 , 0.4 , 0.5 , 0.6 , 0.7 , 0.8 , 0.9 , 1 ]  ,  unit = 's' )'
-'d.input_values( 'coord'  ,  [[ 0.1 , 0.2 , 0.3 , 0.4 , 0.5 , 0.6 , 0.7 , 0.8 , 0.9 , 1] , [1 , 1.1 , 1.2 , 1.3 , 1.4 , 1.5 , 1.6 , 1.7 , 1.8 , 1.9 ]] , unit = 'pixels' )'
+`d.input_values( 't'  ,  [ 0.1 , 0.2 , 0.3 , 0.4 , 0.5 , 0.6 , 0.7 , 0.8 , 0.9 , 1 ]  ,  unit = 's' )`
+`d.input_values( 'coord'  ,  [[ 0.1 , 0.2 , 0.3 , 0.4 , 0.5 , 0.6 , 0.7 , 0.8 , 0.9 , 1] , [1 , 1.1 , 1.2 , 1.3 , 1.4 , 1.5 , 1.6 , 1.7 , 1.8 , 1.9 ]] , unit = 'pixels' )`
 
 _Properties of the trajectory class:_
 
 Each attribute of the trajectory allows integer arguments to index elements in its array, which are then returned.
 
-'print( d.t( 0 , 1 , 2 ) )'
-'print( d.t( [ 0 , 1 , 2 ] ) )'
-'print( d.t( range( 0 , 3 ) ) )'
+`print( d.t( 0 , 1 , 2 ) )`
+`print( d.t( [ 0 , 1 , 2 ] ) )`
+`print( d.t( range( 0 , 3 ) ) )`
 of (deprecated):
-'print( d.t()[ range( 0 , 3 ) ] )'
+`print( d.t()[ range( 0 , 3 ) ] )`
 
-'princoord( d.coord( 0 , 1 , 2 ) )'
-'princoord( d.coord( [ 0 , 1 , 2 ] ) )'
-'princoord( d.coord( range( 0 , 3 ) ) )'
+`princoord( d.coord( 0 , 1 , 2 ) )`
+`princoord( d.coord( [ 0 , 1 , 2 ] ) )`
+`princoord( d.coord( range( 0 , 3 ) ) )`
 of (deprecated):
-'princoord( [ d.coord()[ 0 ][ range( 0 , 3 ) ] , d.coord()[ i ][ range( 0 , 3 ) ] ] )'
+`princoord( [ d.coord()[ 0 ][ range( 0 , 3 ) ] , d.coord()[ i ][ range( 0 , 3 ) ] ] )`
 
-'.start( t = None )' returns the start of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes starting from t.
+`.start( t = None )` returns the start of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes starting from t.
 
-'print( d.start() )'
-'print( d.start( t = 0.5 ) )'
+`print( d.start() )`
+`print( d.start( t = 0.5 ) )`
 
-'.end( t = None )' returns the end of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes ending at t.
+`.end( t = None )` returns the end of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes ending at t.
 
-'print( d.end() )'
-'print( d.end( t = 0.5 ) )'
+`print( d.end() )`
+`print( d.end( t = 0.5 ) )`
 
-'len( d )' outputs the length of the trajectory (i.e. the length of the arrays in the trajectory attributes).
+`len( d )` outputs the length of the trajectory (i.e. the length of the arrays in the trajectory attributes).
 
-'extract(*items)' extracts the listed items from the trajectory attributes: 
+`extract(*items)` extracts the listed items from the trajectory attributes: 
 
-'print( d.extract( 2 , 3 , 8 )'
-'print( d.extract( [ 2 , 3 , 8 ] )'
-'print( d.extract( range( 0 , len( d ) ) ) )' is the identity to 'd'.
+`print( d.extract( 2 , 3 , 8 )`
+`print( d.extract( [ 2 , 3 , 8 ] )`
+`print( d.extract( range( 0 , len( d ) ) ) )` is the identity to `d`.
 
 
 _Operations on the trajectories_
-'.fill()' fills attributes with NaN where there are missing frames.
-'.rotate( angle , angle_err = 0 )' rotates the coordinates by an angle expressed in radiants and propagate the errors accordingly if '.coord_err()' is not empy or if angle_err is not 0.
-'.translate( v , v_err = ( 0 , 0 ) )' translate the trajectory by a vector v. If v_err is not 0 it propagates the error accordingly.
-'.lag( time_shift )' shift in time of the trajectory by time_shift, in the trajectory time units.
+`.fill()` fills attributes with NaN where there are missing frames.
+`.rotate( angle , angle_err = 0 )` rotates the coordinates by an angle expressed in radiants and propagate the errors accordingly if `.coord_err()` is not empy or if angle_err is not 0.
+`.translate( v , v_err = ( 0 , 0 ) )` translate the trajectory by a vector v. If v_err is not 0 it propagates the error accordingly.
+`.lag( time_shift )` shift in time of the trajectory by time_shift, in the trajectory time units.
 
 _Input and output_
 
-'.save( filename )' saves the trajectory as txt to the filename.
-t.save( filename = 'my_first_trajectory.txt )
-'.load(filename,sep=None,comment_char='#',**attribute_names)': loads data from a txt table.
+`.save( filename )` saves the trajectory as txt to the filename.
+`t.save( filename = 'my_first_trajectory.txt' )`
+`.load(filename,sep=None,comment_char='#',**attribute_names)`: loads data from a txt table.
 Data must be ordered in columns. Columns can be separated by spaces or
 tabs or comas (for .csv files). 
 The separator can be entered in sep as a string. The default for sep is None, 
