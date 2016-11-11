@@ -1,6 +1,6 @@
 ##The trajectory class
 
-**Trajectory definition**
+#Trajectory definition
 
 **`Traj(annotations)`** creates a new empty trajectory. Annotations are an optional dictionary allowing whatever entries are needed about the trajectory (name, date, experiment,..)
 
