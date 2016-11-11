@@ -1,7 +1,8 @@
 #The trajectory class
 
 **Trajectory definition**
-`traj(**annotations)` creates a new empty trajectory. Annotations are an optional dictionary allowing whatever entries are needed about the trajectory (name, date, experiment,..)
+
+**`traj(**annotations)`** creates a new empty trajectory. Annotations are an optional dictionary allowing whatever entries are needed about the trajectory (name, date, experiment,..)
 
 `t = Traj( what = "my first trajectory" , folder = "home/foo/" , experiment = "very important" , mood = "today is a beautiful day" )`
 
