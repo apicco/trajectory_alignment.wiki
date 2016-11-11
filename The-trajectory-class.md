@@ -23,9 +23,9 @@ A trajectory contains several attributes:
 
 **`.attributes()`** lists the attributes of the trajectory that are not empty.
 
-**`input_values( attribute , array , unit = '' )`** sets attribute values
+**`.input_values( attribute , array , unit = '' )`** sets attribute values.
 
-**`norm_f()`** normalise the fluorescence intensity `.f()` between 0 and 1
+**`.norm_f()`** normalise the fluorescence intensity `.f()` between 0 and 1.
 
 `d.input_values( 't'  ,  [ 0.1 , 0.2 , 0.3 , 0.4 , 0.5 , 0.6 , 0.7 , 0.8 , 0.9 , 1 ]  ,  unit = 's' )`
 `d.input_values( 'coord'  ,  [[ 0.1 , 0.2 , 0.3 , 0.4 , 0.5 , 0.6 , 0.7 , 0.8 , 0.9 , 1] , [1 , 1.1 , 1.2 , 1.3 , 1.4 , 1.5 , 1.6 , 1.7 , 1.8 , 1.9 ]] , unit = 'pixels' )`
@@ -66,13 +66,13 @@ or modified
 
 which is equivalent to (deprecated) `d.annotations()[ 'mood' ]= 'all this seems pretty complicated. But it is not!'`
 
-**`.start( t = None )`** returns the start of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes starting from t.
+**`.start( t = None )`** returns the start of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attributes starting from t.
 
 `print( d.start() )`
 
 `print( d.start( t = 0.5 ) )`
 
-**`.end( t = None )`** returns the end of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes ending at t.
+**`.end( t = None )`** returns the end of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attributes ending at t.
 
 `print( d.end() )`
 
@@ -93,7 +93,7 @@ which is equivalent to (deprecated) `d.annotations()[ 'mood' ]= 'all this seems 
 
 **`.fill()`** fills attributes with NaN where there are missing frames.
 
-**`.rotate( angle , angle_err = 0 )`** rotates the coordinates by an angle expressed in radiants and propagate the errors accordingly if `.coord_err()` is not empy or if angle_err is not 0.
+**`.rotate( angle , angle_err = 0 )`** rotates the coordinates by an angle expressed in radiants and propagate the errors accordingly if `.coord_err()` is not empty or if angle_err is not 0.
 
 **`.translate( v , v_err = ( 0 , 0 ) )`** translate the trajectory by a vector v. If v_err is not 0 it propagates the error accordingly.
 
@@ -111,7 +111,7 @@ which is equivalent to (deprecated) `d.annotations()[ 'mood' ]= 'all this seems 
 
 `t.save( filename = 'my_first_trajectory.txt' )`
 
-**`.load( filename , sep = None , comment_char = '#' , attribute_names... )`**: loads data from a txt table. Data must be ordered in columns. Columns can be separated by spaces or tabs or comas (for .csv files). The separator can be entered in sep as a string. The default for sep is None, which will recognise colums separated by an arbitraty number of spaces. The strings starting with the comment_char string will be disregarded. Attribute_names associate each column to the right attribute. Attribute_names can be only: 'frames', 't', 'coord', 'f', 'n', 'mol','t_err', 'coord_err', 'f_err', 'mol_err'.
+**`.load( filename , sep = None , comment_char = '#' , attribute_names... )`**: loads data from a txt table. Data must be ordered in columns. Columns can be separated by spaces or tabs or comas (for .csv files). The separator can be entered in sep as a string. The default for sep is None, which will recognise columns separated by an arbitrary number of spaces. The strings starting with the comment_char string will be disregarded. Attribute_names associate each column to the right attribute. Attribute_names can be only: 'frames', 't', 'coord', 'f', 'n', 'mol','t_err', 'coord_err', 'f_err', 'mol_err'.
 
 	t = Traj() #empty trajectory
 	t.load( 'my_first_trajectory.txt' , frames = 0 , t = 1 , coord = ( 2 , 3 ) )
