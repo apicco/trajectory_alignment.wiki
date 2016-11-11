@@ -1,4 +1,4 @@
-#The trajectory class
+##The trajectory class
 
 **Trajectory definition**
 
