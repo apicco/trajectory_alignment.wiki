@@ -66,7 +66,7 @@ which is equivalent to (deprecated) d.annotations()[ 'mood' ]= 'all this seems p
 
 
 
-**`.start( t = None )`** returns the start of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes starting from t.
+**.start( t = None )** returns the start of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes starting from t.
 
 `print( d.start() )`
 
