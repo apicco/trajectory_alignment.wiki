@@ -1,4 +1,4 @@
-	import 	from trajectory_alignment.format.traj import Traj
+	from trajectory_alignment.format.traj import Traj
 	from trajectory_alignment.average.average import load_directory
 	from matplotlib import pyplot as plt
 	
@@ -15,15 +15,24 @@
 	t.annotations( 't_unit' , 's' )
 	print(t) 
 	
-	t.input_values('coord',\
-		[[0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1],\
-		[1,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9]],unit='apples')
+	t.input_values('coord',
+			[[0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1],
+				[1,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9]],
+			unit='apples')
 	print(t)
 	
 	#Let's load a real trajectory. We define the new trajectory first
-	d = Traj( experiment = 'Sla1-GFP' , date = '01/01/2000' , temperature = 'cold!' , note = 'Happy new millenium' )
-	d.load(file_name='example_trajectories/02.data',frames = 0, coord = (1,2), f = 3, comment_char='%', weather = 'clear and sunny' )
-	print(d) #note that the coord_unit is left empty as none was specified in the attributes when calling load
+	d = Traj( 
+			experiment = 'Sla1-GFP' , 
+			date = '01/01/2000' , 
+			temperature = 'cold!' , 
+			note = 'Happy new millenium' )
+	d.load(file_name='example_trajectories/02.data',
+			frames = 0, coord = (1,2), f = 3, 
+			comment_char='%', weather = 'clear and sunny' )
+	#note that the coord_unit is left empty as none was specified 
+	#in the attributes when calling load
+	print(d) 
 	d.annotations('coord_unit' , 'pxl')
 	
 	d.time(0.1045,'s')
