@@ -1,4 +1,7 @@
-%
+Here all the elements of the trajectory class are listed. The trajectory class is defined in format/traj.py and can be imported as
+
+	from tracking.format.traj import Traj
+
 ##Trajectory definition
 
 `Traj(annotations)` creates a new empty trajectory. Annotations are an optional dictionary allowing whatever entries are needed about the trajectory (name, date, experiment,..)
