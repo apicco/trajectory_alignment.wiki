@@ -1,6 +1,6 @@
-Here all the elements of the trajectory class are listed. The trajectory class is defined in format/traj.py and can be imported as
+Here, all the elements of the trajectory class are listed. The trajectory class is defined in format/traj.py and can be imported as
 
-	from tracking.format.traj import Traj
+	from trajectories-alignment.format.traj import Traj
 
 ##Trajectory definition
 
