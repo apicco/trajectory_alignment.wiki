@@ -2,7 +2,7 @@
 
 ##Trajectory definition
 
-**`Traj(annotations)`** creates a new empty trajectory. Annotations are an optional dictionary allowing whatever entries are needed about the trajectory (name, date, experiment,..)
+`Traj(annotations)` creates a new empty trajectory. Annotations are an optional dictionary allowing whatever entries are needed about the trajectory (name, date, experiment,..)
 
 	`t = Traj( what = "my first trajectory" , folder = "home/foo/" , experiment = "very important" , mood = "today is a beautiful day" )`
 
@@ -10,7 +10,7 @@ Annotations can be read and modified at anytime (see `.annotations()`).
 
 `print(t)` prints the trajectory content and its annotatinos.
 
-**Trajectory attributes**
+##Trajectory attributes
 
 A trajectory contains several attributes:
 * `.frames()` is an array of frame indexes of the original image. If the time is present, then `.frames()` and `.t()` must have the same length.
@@ -55,23 +55,21 @@ Annotations can be outputed:
 
 They can be added
 
-d.annotations( 'goals' , 'Understand the meaning of live' )
+`d.annotations( 'goals' , 'Understand the meaning of live' )`
 
 or modified
 
-d.annotations( 'mood' , 'all this seems pretty complicated. But it is not!' )
+`d.annotations( 'mood' , 'all this seems pretty complicated. But it is not!' )`
 
-which is equivalent to (deprecated) d.annotations()[ 'mood' ]= 'all this seems pretty complicated. But it is not!'
+which is equivalent to (deprecated) `d.annotations()[ 'mood' ]= 'all this seems pretty complicated. But it is not!'`
 
-
-
-**`.start( t = None )`** returns the start of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes starting from t.
+`.start( t = None )` returns the start of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes starting from t.
 
 `print( d.start() )`
 
 `print( d.start( t = 0.5 ) )`
 
-**`.end( t = None )`** returns the end of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes ending at t.
+`.end( t = None )` returns the end of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes ending at t.
 
 `print( d.end() )`
 
@@ -88,7 +86,7 @@ which is equivalent to (deprecated) d.annotations()[ 'mood' ]= 'all this seems p
 `print( d.extract( range( 0 , len( d ) ) ) )` is the identity to `d`.
 
 
-**Operations on the trajectories**
+##Operations on the trajectories
 
 `.fill()` fills attributes with NaN where there are missing frames.
 
@@ -98,6 +96,12 @@ which is equivalent to (deprecated) d.annotations()[ 'mood' ]= 'all this seems p
 
 `.lag( time_shift )` shift in time of the trajectory by time_shift, in the trajectory time units.
 
+`.center_of_mass()` translate the trajectory so that its cententer of mass sits on the origin.
+
+`.lifetime( round = 2 )` computes the lifetime of the trajectory and rounds it to 'round' number of float digits.
+
+`.time( delta_t , unit )` times the trajectory using the frame information. Frames are spaced by delta_t of given unit. `.time()` operates only if the `.t()` attribute is empty. 
+
 **Input and output**
 
 `.save( filename )` saves the trajectory as txt to the filename.
@@ -106,9 +110,8 @@ which is equivalent to (deprecated) d.annotations()[ 'mood' ]= 'all this seems p
 
 `.load( filename , sep = None , comment_char = '#' , **attribute_names )`: loads data from a txt table. Data must be ordered in columns. Columns can be separated by spaces or tabs or comas (for .csv files). The separator can be entered in sep as a string. The default for sep is None, which will recognise colums separated by an arbitraty number of spaces. The strings starting with the comment_char string will be disregarded. Attribute_names associate each column to the right attribute. Attribute_names can be only: "frames", "t", "coord", "f", "n", "mol","t_err", "coord_err", "f_err", "mol_err".
 
-example of usage of the load function:
-`t = Traj() #empty trajectory`
-`t.load( 'my_first_trajectory.txt' , frames = 0 , t = 1 , coord = ( 2 , 3 ) )`
+	`t = Traj() #empty trajectory
+	t.load( 'my_first_trajectory.txt' , frames = 0 , t = 1 , coord = ( 2 , 3 ) )`
 
 Note that 'coord' requires two valuse and the column indexing starts from 0.
 
