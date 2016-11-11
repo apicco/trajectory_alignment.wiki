@@ -24,9 +24,9 @@ A trajectory contains several attributes:
 
 Attribute values can be set with `input_values( attribute , array , unit = '' )`:
 
-`d.input_values( 't'  ,  [ 0.1 , 0.2 , 0.3 , 0.4 , 0.5 , 0.6 , 0.7 , 0.8 , 0.9 , 1 ]  ,  unit = 's' )
+`d.input_values( 't'  ,  [ 0.1 , 0.2 , 0.3 , 0.4 , 0.5 , 0.6 , 0.7 , 0.8 , 0.9 , 1 ]  ,  unit = 's' )`
 
-d.input_values( 'coord'  ,  [[ 0.1 , 0.2 , 0.3 , 0.4 , 0.5 , 0.6 , 0.7 , 0.8 , 0.9 , 1] , [1 , 1.1 , 1.2 , 1.3 , 1.4 , 1.5 , 1.6 , 1.7 , 1.8 , 1.9 ]] , unit = 'pixels' )`
+`d.input_values( 'coord'  ,  [[ 0.1 , 0.2 , 0.3 , 0.4 , 0.5 , 0.6 , 0.7 , 0.8 , 0.9 , 1] , [1 , 1.1 , 1.2 , 1.3 , 1.4 , 1.5 , 1.6 , 1.7 , 1.8 , 1.9 ]] , unit = 'pixels' )`
 
 **Properties of the trajectory class:**
 
