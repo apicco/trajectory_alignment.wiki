@@ -38,9 +38,7 @@ Each attribute of the trajectory allows integer arguments to index elements in i
 
 `print( d.t( range( 0 , 3 ) ) )`
 
-or (deprecated):
-
-`print( d.t()[ range( 0 , 3 ) ] )`
+or (deprecated) `print( d.t()[ range( 0 , 3 ) ] )`
 
 `print( d.coord( 0 , 1 , 2 ) )`
 
@@ -48,11 +46,9 @@ or (deprecated):
 
 `print( d.coord( range( 0 , 3 ) ) )`
 
-or (deprecated):
+or (deprecated) `print( [ d.coord()[ 0 ][ range( 0 , 3 ) ] , d.coord()[ i ][ range( 0 , 3 ) ] ] )`
 
-`print( [ d.coord()[ 0 ][ range( 0 , 3 ) ] , d.coord()[ i ][ range( 0 , 3 ) ] ] )`
-
-`.annotations( annotation = None , string = '')`: output the dictionary of the annotations associate to the trajectory (equivalent to `.__dict__()`). If an annotation is inputed it changes the value of the annotation with string. If the annotation is not defined it defines it.
+**`.annotations( annotation = None , string = '')`**: output the dictionary of the annotations associate to the trajectory (equivalent to `.__dict__()`). If an annotation is inputed it changes the value of the annotation with string. If the annotation is not defined it defines it.
 
 Annotations can be outputed:
 
@@ -66,19 +62,17 @@ or modified
 
 d.annotations( 'mood' , 'all this seems pretty complicated. But it is not!' )
 
-which is equivalent to (deprecated)
-
-d.annotations()[ 'mood' ]= 'all this seems pretty complicated. But it is not!'
+which is equivalent to (deprecated) d.annotations()[ 'mood' ]= 'all this seems pretty complicated. But it is not!'
 
 
 
-`.start( t = None )` returns the start of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes starting from t.
+**`.start( t = None )`** returns the start of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes starting from t.
 
 `print( d.start() )`
 
 `print( d.start( t = 0.5 ) )`
 
-`.end( t = None )` returns the end of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes ending at t.
+**`.end( t = None )`** returns the end of the trajectory if the time attribute is defined. If t is specified then it returns the trajectory attibutes ending at t.
 
 `print( d.end() )`
 
