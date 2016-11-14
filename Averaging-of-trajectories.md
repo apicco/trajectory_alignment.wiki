@@ -25,7 +25,7 @@ A trajectory file can look as such:
 The trajectory _example.txt_ can be loaded with:
 
 	load_directory( 
-		path = 'wherever_the_trayectory is',
+		path = 'wherever the trajectory is',
 		frames = 0 ,
 		coord = (1 , 2) ,
 		f = 3 ,
