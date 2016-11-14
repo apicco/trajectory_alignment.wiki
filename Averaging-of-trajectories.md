@@ -43,6 +43,4 @@ Similarly, trajectories that end with 'max_frame' are not considered when comput
 
 All trajectories are used as a reference to align all the remaining trajectories together. The best alignment, which is the one that minimise the dispersion of the aligned trajectories, is saved in a file named as in `output_file`. 
 
-`average_trajectories` returns also two trajectories: one is the best average, which is also saved to a .txt file, the other is the worst average, which can be used as a control of the sensitivity to the alignment and averaging procedure to the trajectories that are taken as reference.
-
-**Annotations**: the average trajectory inherit the annotations of the trajectory that is used as a reference. In addition, the annotation _reference_file_ is added to record of which file has been used as reference.
+`average_trajectories` returns also two trajectories: one is the best average, which is also saved to a .txt file, the other is the worst average, which can be used as a control of the sensitivity to the alignment and averaging procedure to the trajectories that are taken as reference. The average trajectories inherit the annotations of the trajectory that is used as a reference. In addition, the annotation _reference_file_ is added to record which is the that file has been used as reference.
