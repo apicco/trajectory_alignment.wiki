@@ -34,4 +34,6 @@ The trajectory _example.txt_ can be loaded with:
 		coord_unit = 'pixels of our EM-CCD camera')
 
 If the _dt_ is given ( as a float or int ) and no _t_ attribute is later specified, then the time `.t()` attribute is created and it is computed from the frame numbers as _t = ( frame_number - 1 ) * \Delta t$_. As for the coordinates, a _t_unit_ attibute must be added, specifying the unit of time in which _dt_ is expressed.
-http://mathurl.com/render.cgi?%5Czeta%28s%29%20%3D%20%5Csum_%7Bn%3D1%7D%5E%5Cinfty%20%5Cfrac%7B1%7D%7Bn%5Es+1%0A%7D%5Cnocache
+
+![a](http://mathurl.com/render.cgi?%5Czeta%28s%29%20%3D%20%5Csum_%7Bn%3D1%7D%5E%5Cinfty%20%5Cfrac%7B1%7D%7Bn%5Es+1%0A%7D%5Cnocache
+)
