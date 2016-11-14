@@ -33,5 +33,5 @@ The trajectory _example.txt_ can be loaded with:
 		experiment = 'an important one' ,
 		coord_unit = 'pixels of our EM-CCD camera')
 
-If the _dt_ is given ( as a float or int ) and no _t_ attribute is later specified, then the time `.t()` attribute is created and it is computed from the frame numbers as $t = ( frame_number - 1 ) * \Delta t$. As for the coordinates, a _t_unit_ attibute must be added, specifying the unit of time in which _dt_ is expressed.
+If the _dt_ is given ( as a float or int ) and no _t_ attribute is later specified, then the time `.t()` attribute is created and it is computed from the frame numbers as <math display="inline">t = ( frame_number - 1 ) * \Delta t$</math>. As for the coordinates, a _t_unit_ attibute must be added, specifying the unit of time in which _dt_ is expressed.
 
