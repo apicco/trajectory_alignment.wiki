@@ -20,7 +20,7 @@ A trajectory contains several attributes:
 * **`.coord()`** is a matrix of the spatial coordinate of the fluorescent spot centroid.
 * **`.f()`** an array of fluorescence intensities measured from the spots.
 * **`.mol()`** an array of number of molecules, if known.
-* **`n()`** if traj() is an average trajectory, then `.n()` outputs an array containing the number of trajectories used to compute the average at each datapoint.
+* **`.n()`** if traj() is an average trajectory, then `.n()` outputs an array containing the number of trajectories used to compute the average at each datapoint.
 
 `.t()`, `.coord()`, `.f()` and `.n()` have related attributes containing the measured errors, if known. The errors are called with `.t_err()`, `.coord_err()`, `.f_err()` and `.mol_err()` respectively.
 
