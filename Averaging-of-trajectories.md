@@ -8,14 +8,14 @@ The functions necessary to average the different trajectories together are defin
 
 	from trajectory_alignment.average.average import load_directory
 	from trajectory_alignment.average.average import average_trajectories
-
-`load_directory( path , pattern = '.txt' , sep = None , comment_char = '#' , dt = None , t_unit = '' , attrs...)` loads all the trajectories listed in 'path', which have the same 'pattern', into a list of trajectories. The trajectories in 'path' must be text files with the data organised in columns separated by 'sep'. When 'sep' is set to _None_ the separation can be an indefinite number of white spaces. Comment lines in the trajectory files must be identified by the the 'comment_char' at their beginning. 'comment_char' can be a string of any length. 'attrs' is used to assigne each column of the trajectory file to the rigth attribute and it is used to add annotations, if necessary.
+***
+**`load_directory( path , pattern = '.txt' , sep = None , comment_char = '#' , dt = None , t_unit = '' , attrs...)`** loads all the trajectories listed in `path`, which have the same `pattern`, into a list of trajectories. The trajectories in `path` must be text files with the data organised in columns separated by `sep`. When `sep` is set to _None_ the separation can be an indefinite number of white spaces. Comment lines in the trajectory files must be identified by the the `comment_char` at their beginning. `comment_char` can be a string of any length. `attrs` is used to assigne each column of the trajectory file to the right attribute and it is used to add annotations, if necessary.
 
 A trajectory file can look as such:
 
-	# This is an example of a trajectoty. 
+	# This is an example of a trajectory. 
 	# The file name is example.txt
-	# frames x_coord y_coor fluorescence
+	# frames x_coord y_coord fluorescence
 	0 34.037666 47.123764 3.577058
 	1 34.128681 47.177021 3.506692
 	2 34.187073 47.090092 3.378920
@@ -33,7 +33,4 @@ The trajectory _example.txt_ can be loaded with:
 		experiment = 'an important one' ,
 		coord_unit = 'pixels of our EM-CCD camera')
 
-If the _dt_ is given ( as a float or int ) and no _t_ attribute is later specified, then the time `.t()` attribute is created and it is computed from the frame numbers as _t = ( frame_number - 1 ) * \Delta t$_. As for the coordinates, a _t_unit_ attibute must be added, specifying the unit of time in which _dt_ is expressed.
-
-![a](http://mathurl.com/render.cgi?%5Czeta%28s%29%20%3D%20%5Csum_%7Bn%3D1%7D%5E%5Cinfty%20%5Cfrac%7B1%7D%7Bn%5Es+1%0A%7D%5Cnocache
-)
+If the _dt_ is given ( as a float or int ) and no _t_ attribute is later specified, then the time `.t()` attribute is created and it is computed from the frame numbers as t = ( frame_number - 1 ) * dt. As for the coordinates, a _t_unit_ attribute must be added, specifying the unit of time in which _dt_ is expressed.
