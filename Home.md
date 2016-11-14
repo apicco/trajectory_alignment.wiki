@@ -7,6 +7,7 @@ To start with `trajectories-alignment`, read first what are its [dependencies](h
 * [The trajectory class](https://github.com/apicco/trajectories-alignment/wiki/The-trajectory-class)
 * [An example of use of the trajectory class](https://github.com/apicco/trajectory_alignment/wiki/Trajectory-class-example)
 * [Average trajectories together](https://github.com/apicco/trajectory_alignment/wiki/Averaging-of-trajectories)
+* [An example of the averaging of the trajectories](https://github.com/apicco/trajectory_alignment/wiki/Trajectory-class-example)
 
 #External links:
 [ Python ](https://docs.python.org/3/)
