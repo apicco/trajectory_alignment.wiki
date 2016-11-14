@@ -2,6 +2,9 @@ Here are listed examples on the use of the trajectory class.
 
 The examples can be run using the [raw data](https://github.com/apicco/trajectory_alignment/tree/master/example/raw_trajectories) in the [example folder](https://github.com/apicco/trajectory_alignment/tree/master/example) of [trajectory_alignment](https://github.com/apicco/trajectory_alignment). The example reported here is equivalent to [trajectory_class_example.py](https://github.com/apicco/trajectory_alignment/blob/master/example/trajectory_class_example.py) in the [example folder](https://github.com/apicco/trajectory_alignment/tree/master/example).
 
+***
+
+
 
 	from trajectory_alignment.format.traj import Traj
 	from matplotlib import pyplot as plt
