@@ -5,7 +5,7 @@ To start with `trajectories-alignment`, read first what are its [dependencies](h
 #Package content:
 
 * [The trajectory class](https://github.com/apicco/trajectories-alignment/wiki/The-trajectory-class)
-* [An example of use of the trajectory class](https://github.com/apicco/trajectories-alignment/wiki/Example)
+* [An example of use of the trajectory class](https://github.com/apicco/trajectory_alignment/wiki/Trajectory-class-example)
 
 #External links:
 [ Python ](https://docs.python.org/3/)
