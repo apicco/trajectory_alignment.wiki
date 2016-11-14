@@ -34,3 +34,10 @@ The trajectory _example.txt_ can be loaded with:
 		coord_unit = 'pixels of our EM-CCD camera')
 
 If the _dt_ is given ( as a float or int ) and no _t_ attribute is later specified, then the time `.t()` attribute is created and it is computed from the frame numbers as t = ( frame_number - 1 ) * dt. As for the coordinates, a _t_unit_ attribute must be added, specifying the unit of time in which _dt_ is expressed.
+***
+*`average_trajectories( trajectory_list , max_frame = 500 , output_file = 'average' )` align all the trajectories in the list `trajectory_list` together and coputes their average. `max_frame` is the largest frame number to be expected for the trajectories and it is used to estimate whether a trajectory is trunckated at its end. Trajectories that are truncated at their start are recognised by the frame index that starts as 0. If the trajectory are complete the frame indexes should be included between 0 and `max_frame`. 
+Trajectories that start with 0 are not considered when computing the start of the average trajectory, which is the average start of non-trucated trajectories.
+Similarly, trajectories that end with 'max_frame' are not considered when computing the end of the average trajectory.
+All trajectories are used as a reference to align all the remaining trajectories together. The best alignment, which is the one that minimise the dispersion of the aligned trajectories, is saved in a file named as in `output_file`. 
+`average_trajectories` returns also two trajectories: one is the best average, which is also saved to a .txt file, the other is the worst average, which can be used as a control of the sensitivity to the alignment and averaging procedure to the trajectories that are taken as reference.
+**Annotations**: the average trajectory inherit the annotations of the trajectory that is used as a reference. In addition, the annotation _reference_file_ is added to record which file has been used as reference.
