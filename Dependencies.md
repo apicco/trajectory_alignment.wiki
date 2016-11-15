@@ -1,4 +1,4 @@
-`trajectories-alignment` uses exclusively [Python 3.X](https://docs.python.org/3/). In addition, you should install the following libraries:
+`trajectory_alignment` uses exclusively [Python 3.X](https://docs.python.org/3/). In addition, you should install the following libraries:
 
 * [numpy](http://www.numpy.org/) fundamental library for scientific computing;
 * [sklearn](http://scikit-learn.org/stable/) Scikit machine learning library.
