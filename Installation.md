@@ -13,7 +13,7 @@ In the folder that you downloaded there is a `setup.py` file. From the shell typ
 
 	sudo python3.5 setup.py install
 
-The Trajectory Alignment package is now ready to use. Refer to these examples or the exampe in the folder for usage.
+The Trajectory Alignment package is now ready to use. Refer to these [examples](examples/examples) or the example in the folder for usage.
 
 `trajectories-alignment` uses also the following libraries that should be present as defaults in normal python installations:
 
