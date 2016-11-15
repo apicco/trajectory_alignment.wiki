@@ -1,6 +1,6 @@
 Welcome to the trajectories-alignment **documentation** wiki!
 
-To start with `trajectory_alignment`, read first how to [install](Installation) it.
+To start with `trajalign`, read first how to [install](Installation) it.
 
 ## Package content:
 
