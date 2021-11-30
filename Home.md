@@ -44,6 +44,7 @@ If you use this software, please cite:
 [ Kaksonen laboratory ](http://cms.unige.ch/sciences/biochimie/-Marko-Kaksonen-.html)
 
 ## References:
+[Picco, Kukulski, _et al._, MBoC 2018](https://doi.org/10.1091/mbc.E17-11-0688)
 
 [Picco and Kaksonen, Methods in Cell Biology 2017](http://www.sciencedirect.com/science/article/pii/S0091679X16301546) 
 
